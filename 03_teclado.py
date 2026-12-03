@@ -4,8 +4,7 @@ from pynput.mouse import Button
 from pynput.mouse import Controller as Mouse
 from visao import posicao_por_indicacao
 
-CLICAR = True   # mude para False e veja onde o texto cai
-
+CLICAR = True  
 teclado = Controller()
 mouse = Mouse()
 
@@ -19,7 +18,7 @@ if CLICAR:
     mouse.position = posicao
     time.sleep(0.3)
     mouse.click(Button.left, 1)
-    time.sleep(0.5)          # pausa curta: dá tempo de o foco mudar
+    time.sleep(0.5)         
 
 teclado.type("Relatório digitado por Python")
 teclado.tap(Key.enter)
