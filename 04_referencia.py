@@ -7,7 +7,7 @@ time.sleep(5)
 
 tela, monitor, fator = capturar()
 
-# Reduz a imagem só para caber na janela de seleção
+
 escala = min(1.0, 1280 / tela.shape[1])
 miniatura = cv2.resize(tela, None, fx=escala, fy=escala)
 
