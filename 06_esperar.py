@@ -7,10 +7,10 @@ mouse = Controller()
 print("Feche o editor. Começando em 3 segundos...")
 time.sleep(3)
 
-# Tentativa 1: busca imediata
+
 print("Busca imediata:", localizar("referencia.png"))
 
-# Tentativa 2: espera até 10 s (abra o editor agora!)
+
 print("Esperando o alvo aparecer por até 10 segundos...")
 achou = esperar_e_localizar("referencia.png", limiar=0.85, timeout=10)
 
