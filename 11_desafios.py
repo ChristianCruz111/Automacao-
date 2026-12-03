@@ -1,11 +1,4 @@
-"""Desafios extras do projeto final.
-
-1. Repete o relatório 3 vezes, com intervalo de 2 s, reencontrando o alvo a cada vez.
-2. Marca o alvo achado com cv2.rectangle dentro do resultado.png.
-3. Acha várias ocorrências da referência com np.where(res >= limiar) e clica em cada uma.
-
-Esc para tudo, a qualquer momento.
-"""
+"""Desafios extras do projeto final"""
 import threading
 import time
 from datetime import datetime
